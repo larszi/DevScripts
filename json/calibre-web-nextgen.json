@@ -1,0 +1,55 @@
+{
+  "name": "Calibre-Web-NextGen",
+  "slug": "calibre-web-nextgen",
+  "categories": [
+    13
+  ],
+  "date_created": "2026-12-08",
+  "type": "ct",
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 8083,
+  "documentation": "https://wiki.calibrewebnextgen.com/",
+  "website": "https://github.com/new-usemame/Calibre-Web-NextGen",
+  "repository": "https://github.com/new-usemame/Calibre-Web-NextGen",
+  "architectures": [
+    "amd64"
+  ],
+  "platforms": [
+    "pve"
+  ],
+  "logo": "https://cdn.jsdelivr.net/gh/new-usemame/Calibre-Web-NextGen@main/README_images/cwa-logo-round-light.svg",
+  "description": "Calibre-Web-NextGen is a self-hosted Calibre ebook library for browsers and e-readers, continuing Calibre-Web-Automated with an updated web UI, automated book ingestion and format conversion, metadata and cover enforcement, OPDS feeds, and Kobo and KOReader sync.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/calibre-web-nextgen.sh",
+      "config_path": "/opt/calibre-web-nextgen_data/cwng.env",
+      "resources": {
+        "cpu": 2,
+        "ram": 2048,
+        "hdd": 10,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": "admin",
+    "password": "admin123"
+  },
+  "notes": [
+    {
+      "text": "Change the default admin/admin123 password immediately after your first login.",
+      "type": "warning"
+    },
+    {
+      "text": "Your Calibre library lives in /opt/calibre-web-nextgen-library and books dropped into /opt/calibre-web-nextgen-ingest are imported automatically.",
+      "type": "info"
+    },
+    {
+      "text": "Point KOReader sync clients at http://<IP>:8083/kosync (the cwngsync plugin zip can be downloaded from the web UI).",
+      "type": "info"
+    }
+  ]
+}
